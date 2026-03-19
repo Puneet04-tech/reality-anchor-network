@@ -1,0 +1,6 @@
+[build]
+  publish = "dist"
+  command = "npm run build"
+
+[build.environment]
+  VITE_REALITY_SERVER_URL = "https://your-app.onrender.com"

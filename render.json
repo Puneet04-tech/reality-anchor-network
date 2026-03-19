@@ -1,0 +1,15 @@
+{
+  "version": "1",
+  "services": {
+    "api": {
+      "type": "web",
+      "runtime": "node",
+      "rootDir": ".",
+      "buildCommand": "npm install",
+      "startCommand": "npm start",
+      "envVars": {
+        "NODE_ENV": "production"
+      }
+    }
+  }
+}

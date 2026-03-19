@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
     "server": "node server.js",
+    "start": "node server.js",
     "dev:all": "concurrently \"npm run server\" \"npm run dev\"",
     "check:gemini": "node scripts/check-gemini.js",
     "check:hedera": "node scripts/check-hedera.js",
