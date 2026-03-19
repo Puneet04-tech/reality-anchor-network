@@ -1,0 +1,8 @@
+{
+  "name": "Reality Anchor Network",
+  "description": "Programmable hardware wallet for the physical world using PaperDNA fingerprinting and multi-sensor physics proofs.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
